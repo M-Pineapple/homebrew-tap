@@ -1,10 +1,10 @@
 class DevProjectCoordinator < Formula
   desc "Local desk for AI agents: track projects as JSON with Analytics and Kanban views"
   homepage "https://github.com/M-Pineapple/Dev-Project-Coordinator"
-  url "https://github.com/M-Pineapple/Dev-Project-Coordinator/releases/download/v2.0.2/dev-project-coordinator-v2.0.2-macos-universal.tar.gz"
-  sha256 "b56f85baa5759dae5581832cd1085a99fc3501cfc8db7c299832205e6b405c56"
+  url "https://github.com/M-Pineapple/Dev-Project-Coordinator/releases/download/v2.1.0/dev-project-coordinator-v2.1.0-macos-universal.tar.gz"
+  sha256 "124ffb212646286a9074a4e7001ea61f1d435511348e3685ecd26829cc76cd12"
   license "Apache-2.0"
-  version "2.0.2"
+  version "2.1.0"
 
   depends_on macos: :ventura
 
