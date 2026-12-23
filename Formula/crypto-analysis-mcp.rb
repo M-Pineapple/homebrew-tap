@@ -1,10 +1,10 @@
 class CryptoAnalysisMcp < Formula
   desc "Crypto technical analysis MCP server with indicators and signals for 2,500+ coins"
   homepage "https://github.com/M-Pineapple/CryptoAnalysisMCP"
-  url "https://github.com/M-Pineapple/CryptoAnalysisMCP/releases/download/v1.3.3/CryptoAnalysisMCP-v1.3.3-macos-universal.tar.gz"
-  sha256 "e865ec476a03b90096526886c8ced780131e874710bd855e05796f94c7aefe85"
+  url "https://github.com/M-Pineapple/CryptoAnalysisMCP/releases/download/v1.3.4/CryptoAnalysisMCP-v1.3.4-macos-universal.tar.gz"
+  sha256 "a44615eaf083d8aaf4279fb5dabaef3da1357494777228e170db8cfdeab23c8d"
   license "MIT"
-  version "1.3.3"
+  version "1.3.4"
 
   depends_on macos: :ventura
 
