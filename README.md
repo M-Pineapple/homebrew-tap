@@ -31,7 +31,7 @@ brew install m-pineapple/tap/textedit-mcp
 | Formula | Binaries installed | Version | Repository |
 |---|---|---:|---|
 | `dev-project-coordinator` | `project-coordinator`, `dpc` | `2.0.2` | [M-Pineapple/Dev-Project-Coordinator](https://github.com/M-Pineapple/Dev-Project-Coordinator) |
-| `crypto-analysis-mcp` | `CryptoAnalysisMCP` | `1.3.3` | [M-Pineapple/CryptoAnalysisMCP](https://github.com/M-Pineapple/CryptoAnalysisMCP) |
+| `crypto-analysis-mcp` | `CryptoAnalysisMCP` | `1.3.5` | [M-Pineapple/CryptoAnalysisMCP](https://github.com/M-Pineapple/CryptoAnalysisMCP) |
 | `warp-command-runner` | `warp-command-runner`, `warp-command-runner-config` | `8.0.5` | [M-Pineapple/warp-command-runner](https://github.com/M-Pineapple/warp-command-runner) |
 | `seashell` | `seashell`, `seashell-config` | `2.2.6` | [M-Pineapple/seashell](https://github.com/M-Pineapple/seashell) |
 | `textedit-mcp` | `textedit-mcp` | `1.0.2` | [M-Pineapple/TextEdit-MCP](https://github.com/M-Pineapple/TextEdit-MCP) |
